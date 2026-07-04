@@ -1,0 +1,10 @@
+# Copy to terraform.tfvars and adjust. terraform.tfvars is git-ignored.
+
+# subscription_id    = "00000000-0000-0000-0000-000000000000"  # or use ARM_SUBSCRIPTION_ID
+ssh_public_key_path  = "~/.ssh/id_ed25519.pub"
+
+# Lock SSH to your own IP (find it with: curl ifconfig.me)
+allowed_ssh_cidr     = "203.0.113.4/32"
+
+# location           = "northeurope"
+# vm_size            = "Standard_B2s"

@@ -1,0 +1,42 @@
+# ---- Terraform ----
+# Local .terraform directories (provider plugins, modules)
+**/.terraform/*
+.terraform.lock.hcl.tmp
+
+# State files — may contain SECRETS, never commit
+*.tfstate
+*.tfstate.*
+*.tfstate.backup
+
+# Crash log
+crash.log
+crash.*.log
+
+# Variable files that hold real values / secrets.
+# We DO commit the *.example templates so people know what to fill in.
+*.tfvars
+*.tfvars.json
+!*.tfvars.example
+
+# CLI config that may hold credentials
+.terraformrc
+terraform.rc
+
+# Plan output files
+*.tfplan
+plan.out
+
+# ---- Keys / secrets that might land next to the code ----
+*.pem
+*.key
+*_rsa
+*_rsa.pub
+id_rsa*
+
+# ---- OS / editor noise ----
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.idea/
+.vscode/

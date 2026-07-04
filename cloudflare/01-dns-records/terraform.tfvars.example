@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in. terraform.tfvars is git-ignored.
+
+domain = "example.com"          # a zone you already have in Cloudflare
+app_ip = "203.0.113.10"         # where app.example.com should point
+
+# txt_verification = "google-site-verification=..."
+# cloudflare_api_token is best set via the CLOUDFLARE_API_TOKEN env var instead.
